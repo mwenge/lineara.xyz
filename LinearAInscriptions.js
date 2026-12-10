@@ -7360,7 +7360,7 @@ var inscriptions = new Map([
         "*188",
         "𐄁",
         "\n",
-        "flax",
+        "SA",
         "\n",
         "11",
         "¹⁄₂",
@@ -12295,7 +12295,7 @@ var inscriptions = new Map([
         "[?]-RA₂-TI",
         "10",
         "\n",
-        "flour",
+        "JU",
         "\n",
         "𐝫"
     ],
@@ -12931,7 +12931,7 @@ var inscriptions = new Map([
     "support": "Tablet",
     "transcription": "𐝫𐘻𐝫\n𐝫𐄊𐝫\n𐝫",
     "translatedWords": [
-        "liquid?",
+        "MI",
         "\n",
         "4",
         "\n",
@@ -44976,7 +44976,7 @@ var inscriptions = new Map([
         "𐄁",
         "gives",
         "𐄁",
-        "pig"
+        "AU"
     ],
     "transliteratedWords": [
         "𐄁",
@@ -45815,7 +45815,7 @@ var inscriptions = new Map([
     "support": "Tablet",
     "transcription": "𐝫𐘧𐄁𐛵𐄖𐝫\n𐝫𐄉𐝆𐘝𐝫\n𐝫",
     "translatedWords": [
-        "3/4",
+        "JE",
         "𐄁",
         "grain",
         "70",
@@ -49195,7 +49195,7 @@ var inscriptions = new Map([
         "TA",
         "2",
         "\n",
-        "3/4",
+        "JE",
         "2",
         "\n",
         "QE-[?]",
@@ -56716,7 +56716,7 @@ var inscriptions = new Map([
     "support": "Clay vessel",
     "transcription": "𐝫𐘶𐄁𐘱𐘤𐄁𐘤𐝫",
     "translatedWords": [
-        "flour",
+        "JU",
         "𐄁",
         "JA-SI",
         "𐄁",
@@ -57767,7 +57767,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐛴",
     "scribe": "",
     "site": "Kythera",
-    "support": "Stone object",
+    "support": "Clay object",
     "transcription": "𐛴",
     "translatedWords": [
         "GRA+E"
@@ -58644,7 +58644,7 @@ var inscriptions = new Map([
     ]
 }],
 ["MAZb15",{
-    "context": "",
+    "context": "MMIII",
     "facsimileImages": [
         "images/MAZb15-Facsimile.jpg"
     ],
@@ -59590,7 +59590,7 @@ var inscriptions = new Map([
     ]
 }],
 ["PEZg6",{
-    "context": "",
+    "context": "MMIII",
     "facsimileImages": [
         "images/PEZg6-Facsimile.png"
     ],
@@ -59609,7 +59609,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐘚𐘅𐝫𐘃𐄁\n—\n𐘳𐘅𐙁𐘧𐄁\n—\n𐝫",
     "scribe": "",
     "site": "Petras",
-    "support": "Stone object",
+    "support": "Clay object",
     "transcription": "𐘚𐘅𐝫𐘃𐄁\n—\n𐘳𐘅𐙁𐘧𐄁\n—\n𐝫",
     "translatedWords": [
         "I-NA-[?]-TE",
@@ -59664,7 +59664,7 @@ var inscriptions = new Map([
     ],
     "parsedInscription": "",
     "scribe": "",
-    "site": "Petras",
+    "site": "Petsophas",
     "support": "Roundel",
     "transcription": "",
     "translatedWords": [],
@@ -62266,7 +62266,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐙍",
     "scribe": "",
     "site": "Phaistos",
-    "support": "Tablet",
+    "support": "Nodule",
     "transcription": "𐙍",
     "translatedWords": [
         "wine"
@@ -64849,7 +64849,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐙁𐄓𐘫𐄋\n𐙑𐄍𐘎𐄏𐘳𐄊",
     "scribe": "",
     "site": "Thera",
-    "support": "Stone object",
+    "support": "Clay object",
     "transcription": "𐙁𐄓𐘫𐄋\n𐙑𐄍𐘎𐄏𐘳𐄊",
     "translatedWords": [
         "MA",
@@ -64896,7 +64896,7 @@ var inscriptions = new Map([
     "facsimileImages": [],
     "findspot": "",
     "imageRights": "",
-    "imageRightsURL": "papers/GORILA-Vol4.pdf#page=146",
+    "imageRightsURL": "",
     "images": [
         "images/THEZb5-Inscription.jpg"
     ],
@@ -65124,7 +65124,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐘢𐘻𐘳𐘠𐘽",
     "scribe": "",
     "site": "Troy",
-    "support": "Stone object",
+    "support": "Clay object",
     "transcription": "𐘢𐘻𐘳𐘠𐘽",
     "translatedWords": [
         "PI-MI-TA-TI-RA₂"
@@ -65152,7 +65152,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐘬𐘻𐘳𐘠𐘽",
     "scribe": "",
     "site": "Troy",
-    "support": "Stone object",
+    "support": "Clay object",
     "transcription": "𐘬𐘻𐘳𐘠𐘽",
     "translatedWords": [
         "DU-MI-TA-TI-RA₂"
@@ -65733,7 +65733,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐝫𐙁𐘘𐘇",
     "scribe": "",
     "site": "Tylissos",
-    "support": "Stone object",
+    "support": "Clay object",
     "transcription": "𐝫𐙁𐘘𐘇",
     "translatedWords": [
         "MA-RU-A"
@@ -71315,8 +71315,8 @@ var inscriptions = new Map([
     ],
     "parsedInscription": "𐘀𐘬𐙕𐝫𐝫",
     "scribe": "",
-    "site": "",
-    "support": "Stone object",
+    "site": "Drama",
+    "support": "Clay object",
     "transcription": "𐘀𐘬𐙕𐝫𐝫",
     "translatedWords": [
         "DA-DU-*301-[?]-[?]"
@@ -71505,7 +71505,7 @@ var inscriptions = new Map([
     ],
     "parsedInscription": "𐝫𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
     "scribe": "",
-    "site": "Larani",
+    "site": "Tel Lachish",
     "support": "Stone vessel",
     "transcription": "𐝫𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
     "translatedWords": [
