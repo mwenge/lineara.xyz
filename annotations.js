@@ -63942,15 +63942,28 @@ var wordAnnotations =
         "tagsForWords": [
             {
                 "tags": [
-                    "word",
-                    "Only instance of word",
+                    "logogram",
+                    "commodity",
+                    "Appears at 7 find sites",
+                    "word or logoram",
+                    "head word",
+                    "recurring head word"
+                ],
+                "transliteratedWord": "OLE",
+                "word": "𐙖"
+            },
+            {
+                "tags": [
+                    "logogram",
+                    "transaction sign",
+                    "Haghia Triada",
+                    "Petras",
                     "word or logoram",
                     "assigned number",
-                    "place name",
-                    "head word"
+                    "head word elsewhere"
                 ],
-                "transliteratedWord": "OLE-*307",
-                "word": "𐙖𐙛"
+                "transliteratedWord": "*307",
+                "word": "𐙛"
             },
             {
                 "tags": [

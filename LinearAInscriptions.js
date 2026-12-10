@@ -59350,7 +59350,7 @@ var inscriptions = new Map([
     ]
 }],
 ["PEWy5",{
-    "context": "",
+    "context": "LMIB",
     "facsimileImages": [
         "images/PEWy5-Facsimile.jpg"
     ],
@@ -59367,20 +59367,23 @@ var inscriptions = new Map([
     "parsedInscription": "𐙖𐙛𐄇𐝆",
     "scribe": "",
     "site": "Petras",
-    "support": "Tablet",
+    "support": "Nodule",
     "transcription": "𐙖𐙛𐄇𐝆",
     "translatedWords": [
-        "OLE-*307",
+        "olive oil",
+        "*307",
         "1",
         "¹⁄₂"
     ],
     "transliteratedWords": [
-        "OLE-*307",
+        "OLE",
+        "*307",
         "1",
         "¹⁄₂"
     ],
     "words": [
-        "𐙖𐙛",
+        "𐙖",
+        "𐙛",
         "𐄇",
         "𐝆"
     ]
@@ -59565,7 +59568,7 @@ var inscriptions = new Map([
     "parsedInscription": "𐙖𐙛𐄇𐝆",
     "scribe": "",
     "site": "Petras",
-    "support": "Stone object",
+    "support": "Nodule",
     "transcription": "𐙖𐙛𐄇𐝆",
     "translatedWords": [
         "olive oil",
@@ -76236,8 +76239,8 @@ var wordsInCorpus = new Map([
 ["𐄎", 25],
 ["𐙋", 25],
 ["𐝁", 24],
+["𐙖", 24],
 ["𐜙", 23],
-["𐙖", 23],
 ["𐜋", 22],
 ["𐝂", 22],
 ["𐘇", 21],
@@ -76314,9 +76317,9 @@ var wordsInCorpus = new Map([
 ["𐘑", 7],
 ["𐘞", 7],
 ["𐘈", 7],
+["𐙛", 7],
 ["𐘉𐘅𐘾𐘅𐘤", 6],
 ["𐙁𐘆", 6],
-["𐙛", 6],
 ["𐘾𐘂", 6],
 ["𐝓", 6],
 ["𐄑𐄈", 6],
@@ -77222,7 +77225,6 @@ var wordsInCorpus = new Map([
 ["𐘄𐘋", 1],
 ["𐘄𐘪𐘙", 1],
 ["𐙉𐘠𐘡", 1],
-["𐙖𐙛", 1],
 ["𐘇𐘯", 1],
 ["𐘇𐘾𐘴𐘸𐘳𐘅𐘤𐘱𐘈𐙇𐘍", 1],
 ["𐘳𐘅𐙁𐘧", 1],

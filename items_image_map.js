@@ -129052,7 +129052,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "*307",
             "coords": {
                 "x": 93,
@@ -129062,7 +129062,7 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "2",
             "ideogram": "1",
             "coords": {
                 "x": 153,
@@ -129072,7 +129072,7 @@ const coordinates =
             }
         },
         {
-            "word": "2",
+            "word": "3",
             "ideogram": "¹⁄₂",
             "coords": {
                 "x": 167,
@@ -129094,7 +129094,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "*307",
             "coords": {
                 "x": 97,
@@ -129104,7 +129104,7 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "2",
             "ideogram": "1",
             "coords": {
                 "x": 157,
@@ -129114,7 +129114,7 @@ const coordinates =
             }
         },
         {
-            "word": "2",
+            "word": "3",
             "ideogram": "¹⁄₂",
             "coords": {
                 "x": 170,

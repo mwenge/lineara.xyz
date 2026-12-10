@@ -59272,7 +59272,7 @@
     ]
 }],
 ["PEWy5",{
-    "context": "",
+    "context": "LMIB",
     "facsimileImages": [
         "images/PEWy5-Facsimile.jpg"
     ],
@@ -59289,20 +59289,23 @@
     "parsedInscription": "𐙖𐙛𐄇𐝆",
     "scribe": "",
     "site": "Petras",
-    "support": "Tablet",
+    "support": "Nodule",
     "transcription": "𐙖𐙛𐄇𐝆",
     "translatedWords": [
-        "OLE-*307",
+        "olive oil",
+        "*307",
         "1",
         "¹⁄₂"
     ],
     "transliteratedWords": [
-        "OLE-*307",
+        "OLE",
+        "*307",
         "1",
         "¹⁄₂"
     ],
     "words": [
-        "𐙖𐙛",
+        "𐙖",
+        "𐙛",
         "𐄇",
         "𐝆"
     ]
@@ -59487,7 +59490,7 @@
     "parsedInscription": "𐙖𐙛𐄇𐝆",
     "scribe": "",
     "site": "Petras",
-    "support": "Stone object",
+    "support": "Nodule",
     "transcription": "𐙖𐙛𐄇𐝆",
     "translatedWords": [
         "olive oil",
